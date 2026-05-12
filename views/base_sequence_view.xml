@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--    CUSTOMIZE IR SEQUENCE VIEW   -->
+    <record id="base_sequence_view" model="ir.ui.view">
+        <field name="name">base.sequence.view</field>
+        <field name="model">ir.sequence</field>
+        <field name="inherit_id" ref="base.sequence_view" />
+        <field name="arch" type="xml">
+            <field name="date_range_ids" position="before">
+                <group name="duration" col="3" string="Duration Setting"
+                    invisible="use_date_range == False">
+                    <group>
+                        <field name="unit_of_time" required="use_date_range == True" />
+                    </group>
+                    <group>
+                        <field name="duration_step" />
+                    </group>
+                    <group>
+                        <field name="len_of_year" string="Periods/Fiscal Year" />
+                    </group>
+                </group>
+            </field>
+
+            <xpath expr="//field[@name='date_range_ids']/list/field[@name='date_to']"
+                position="after">
+                <field name="fiscal_year" />
+            </xpath>
+        </field>
+    </record>
+
+    <!--    CREATE MODEL GROUP SEQUENCE VIEW   -->
+    <record id='view_model_group_sequence_search' model='ir.ui.view'>
+        <field name='name'>model.group.sequence.search</field>
+        <field name='model'>model.group.sequence</field>
+        <field name='arch' type='xml'>
+            <search string='Model group sequence'>
+                <field name="name" />
+                <field name='prefix' />
+                <field name="model_type" />
+                <separator />
+                <group name="group_by">
+                    <filter name="by_type" string="Model Type" domain="[]"
+                        context="{'group_by': 'model_type'}" />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id='view_model_group_sequence_list' model='ir.ui.view'>
+        <field name='name'>model.group.sequence.list</field>
+        <field name='model'>model.group.sequence</field>
+        <field name='arch' type='xml'>
+            <list string='Model group sequence'>
+                <field name="name" />
+                <field name='model_type' />
+                <field name='prefix' />
+                <field name="padding" />
+                <field name="sequence_id" />
+            </list>
+        </field>
+    </record>
+
+    <record id='view_model_group_sequence_form' model='ir.ui.view'>
+        <field name='name'>model.group.sequence.form</field>
+        <field name='model'>model.group.sequence</field>
+        <field name='arch' type='xml'>
+            <form string='Model group sequence'>
+                <sheet>
+                    <group name="company">
+                        <field name="company_id"
+                            options="{'no_create': True,'no_quick_create': True}"
+                            groups="base.group_multi_company" />
+                    </group>
+                    <group name="main">
+                        <group>
+                            <field name="name" />
+                            <field name="model_type" required="1" />
+                        </group>
+                        <group>
+                            <field name="prefix" />
+                            <field name="padding" />
+                        </group>
+                    </group>
+
+                    <group>
+                        <group>
+                            <field name="sequence_id" string="Sequence Ref."
+                                options="{'no_create': True,'no_quick_create': True,'no_create_edit' : True}" />
+                        </group>
+                        <button name="generate_sequence" string="Gen Sequence" type="object"
+                            class="oe_inline fa fa-arrow-right oe_link"
+                            invisible="sequence_id != False" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- window action -->
+    <record model="ir.actions.act_window" id="model_group_sequence_action">
+        <field name="name">Model Group Sequences</field>
+        <field name="res_model">model.group.sequence</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create new model group sequence ...</p>
+        </field>
+    </record>
+
+    <menuitem action="model_group_sequence_action" id="menu_model_group_sequence_form"
+        parent="base.next_id_5" sequence="20" />
+
+</odoo>

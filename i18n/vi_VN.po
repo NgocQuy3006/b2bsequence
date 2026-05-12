@@ -1,0 +1,219 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* b2b_base_sequence
+#
+# Translators:
+# Kiet La Tuan <latuankiet@gmail.com>, 2019
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 13.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-01-10 07:53+0000\n"
+"PO-Revision-Date: 2020-01-10 07:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,help:b2b_base_sequence.field_model_group_sequence__company_id
+msgid "Company related to this Group Sequence"
+msgstr "Công ty liên quan đến nhóm trình tự này"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.actions.act_window,help:b2b_base_sequence.model_group_sequence_action
+msgid "Create new model group sequence ..."
+msgstr "Tạo mới nhóm trình tự ..."
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__create_uid
+msgid "Created by"
+msgstr "Được tạo bởi"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__create_date
+msgid "Created on"
+msgstr "Thời điểm tạo"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__model_group_sequence__model_type__customer
+msgid "Customer Sequence"
+msgstr "Trình tự khách hàng"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__ir_sequence__unit_of_time__3
+msgid "Daily"
+msgstr "Hàng ngày"
+
+#. module: b2b_base_sequence
+#: model:ir.model,name:b2b_base_sequence.model_model_group_sequence
+msgid "Define multi sequence for model object"
+msgstr "Định nghĩa đa trình tự cho mô hình đối tượng"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__name
+msgid "Description"
+msgstr "Diễn giải"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.base_sequence_view
+msgid "Duration Setting"
+msgstr "Thiết lập Thời lượng"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_ir_sequence__duration_step
+msgid "Duration Step"
+msgstr "Bước nhảy của thời lượng"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_ir_sequence__unit_of_time
+msgid "Duration Time"
+msgstr "Thời lượng trở về"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__model_group_sequence__model_type__employee
+msgid "Employee Sequence"
+msgstr "Trình tự nhân viên"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_ir_sequence_date_range__fiscal_year
+msgid "Fiscal Year"
+msgstr "Năm tài chính"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__model_group_sequence__model_type__asset
+msgid "Fixed Asset Sequence"
+msgstr "Trình tự tài sản"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_form
+msgid "Gen Sequence"
+msgstr "Tạo trình tự"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_search
+msgid "Group By"
+msgstr "Nhóm theo"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__id
+msgid "ID"
+msgstr ""
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence____last_update
+msgid "Last Modified on"
+msgstr "Sửa lần cuối"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật gần đây bởi"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật gần đây vào"
+
+#. module: b2b_base_sequence
+#: model:ir.actions.act_window,name:b2b_base_sequence.model_group_sequence_action
+#: model:ir.ui.menu,name:b2b_base_sequence.menu_model_group_sequence_form
+msgid "Model Group Sequences"
+msgstr "Nhóm trình tự"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_search
+msgid "Model Type"
+msgstr "Kiểu nhóm"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_form
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_search
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_tree
+msgid "Model group sequence"
+msgstr "Nhóm trình tự"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__ir_sequence__unit_of_time__2
+msgid "Monthly"
+msgstr "Hàng tháng"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,help:b2b_base_sequence.field_ir_sequence__len_of_year
+msgid "Number of period per fiscal year"
+msgstr "Số kỳ trong một năm tài chính"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_ir_sequence__len_of_year
+msgid "Periods per Fiscal Year"
+msgstr "Số kỳ trong một năm tài chính"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.base_sequence_view
+msgid "Periods/Fiscal Year"
+msgstr "Số kỳ/Năm"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__prefix
+msgid "Prefix"
+msgstr "Tiền tố"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__model_group_sequence__model_type__product
+msgid "Product Sequence"
+msgstr "Trình tự vật tư"
+
+#. module: b2b_base_sequence
+#: model:ir.model,name:b2b_base_sequence.model_ir_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__sequence_id
+msgid "Sequence"
+msgstr "Trình tự"
+
+#. module: b2b_base_sequence
+#: model:ir.model,name:b2b_base_sequence.model_ir_sequence_date_range
+msgid "Sequence Date Range"
+msgstr "Trình tự nhóm ngày"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_form
+msgid "Sequence Ref."
+msgstr "Tham chiếu đến"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__padding
+msgid "Sequence Size"
+msgstr "Kích thước trình tự"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields,field_description:b2b_base_sequence.field_model_group_sequence__model_type
+msgid "Sequence of"
+msgstr "Trình tự của"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__model_group_sequence__model_type__supplier
+msgid "Supplier Sequence"
+msgstr "Trình tự nhà cung cấp"
+
+#. module: b2b_base_sequence
+#: model:ir.model.fields.selection,name:b2b_base_sequence.selection__ir_sequence__unit_of_time__1
+msgid "Yearly"
+msgstr "Hàng năm"
+
+#. module: b2b_base_sequence
+#: model_terms:ir.ui.view,arch_db:b2b_base_sequence.view_model_group_sequence_search
+msgid "model_type"
+msgstr "Kiểu mô hình"

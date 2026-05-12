@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+"access_sequence_group_system","model_group_sequence group_system","model_model_group_sequence","base.group_system",1,1,1,1
+"access_sequence_group_user","model_group_sequence group_user","model_model_group_sequence","base.group_user",1,0,0,0
